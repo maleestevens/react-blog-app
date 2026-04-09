@@ -1,0 +1,49 @@
+.headerContainer {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+    background: linear-gradient(90deg, #3b49df, #4f5dff);
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.navList {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.navList a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navList a:hover {
+    text-decoration: underline;
+}
+
+.navList button {
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: white;
+    color: #3b49df;
+}
+
+body.dark .navList button {
+    background-color: #e8ecff;
+    color: #2f3ab2;
+}

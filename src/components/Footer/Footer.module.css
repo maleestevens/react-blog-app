@@ -1,0 +1,18 @@
+.footerContainer {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 4rem;
+    font-family: sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.light .footerContainer {
+    background-color: #3b49df;
+    color: white;
+}
+
+body.dark .footerContainer {
+    background-color: #161b22;
+    color: #d6d9df;
+    border-top: 1px solid #2a2f3a;
+}
